@@ -23,7 +23,7 @@ async function mostrarAnimacao(rolagem) {
   const largura = await OBR.viewport.getWidth();
   await OBR.popover.open({
     id: POPOVER,
-    url: "/rolagem-v8.html#" + encodeURIComponent(JSON.stringify(rolagem)),
+    url: new URL("rolagem-v8.html", location.href).href + "#" + encodeURIComponent(JSON.stringify(rolagem)),
     width: 380,
     height: Math.min(700, 340 + ((rolagem.damage ? rolagem.damage.length : 0) + (rolagem.alvo && typeof rolagem.alvo.bruto === "number" ? 1 : 0)) * 42),
     anchorReference: "POSITION",
@@ -48,12 +48,12 @@ OBR.onReady(() => {
     id: "fichas-dnd-v1/menu-iniciativa",
     icons: [
       {
-        icon: "/icon.svg",
+        icon: new URL("icon.svg", location.href).href,
         label: "Adicionar à iniciativa",
         filter: { every: [...base, { key: ["metadata", INIT_KEY], value: undefined }], permissions: ["UPDATE"] }
       },
       {
-        icon: "/icon.svg",
+        icon: new URL("icon.svg", location.href).href,
         label: "Remover da iniciativa",
         filter: { every: [...base, { key: ["metadata", INIT_KEY], value: undefined, operator: "!=" }], permissions: ["UPDATE"] }
       }

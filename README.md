@@ -20,6 +20,10 @@ Exemplo de link (GitHub Pages):
 2. Em Settings, Pages, escolha Deploy from a branch, a branch `main` e a pasta `/ (root)`.
 3. Espere alguns minutos e abra o link do `manifest.json` no navegador para conferir que ele aparece.
 
+## Se aparecer "There isn't a GitHub Pages site here"
+
+Os caminhos do `manifest.json` desta versão são relativos (sem `/` no começo), para funcionar em repositórios normais do GitHub Pages (`usuario.github.io/repositorio/`). Se mesmo assim der esse erro, confira se o Pages está ativado, se o repositório é público e se o link do manifest abre no navegador.
+
 ## Usar junto com outra versão
 
 Esta versão usa nomes próprios (`fichas-dnd-v1`) para canais, dados salvos e itens do mapa, então pode ficar ativa na mesma sala de outra versão sem que uma interfira na outra. As fichas ficam salvas no navegador por endereço de hospedagem. Para levar fichas de outro endereço, use Exportar na extensão antiga e Importar nesta.

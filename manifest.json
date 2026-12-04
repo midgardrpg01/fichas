@@ -5,11 +5,11 @@
   "manifest_version": 1,
   "action": {
     "title": "Fichas D&D v1",
-    "icon": "/icon.svg",
-    "popover": "/app-v1.html",
+    "icon": "icon.svg",
+    "popover": "app-v1.html",
     "width": 500,
     "height": 640
   },
-  "background_url": "/fundo-v8.html",
+  "background_url": "fundo-v8.html",
   "author": "mateuscapis"
 }
